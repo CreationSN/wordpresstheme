@@ -1,0 +1,8 @@
+@import "tailwindcss" theme(static);
+@import "./theme-tokens.css";
+@source "../views/";
+@source "../../app/";
+
+* {
+    display:;
+}
